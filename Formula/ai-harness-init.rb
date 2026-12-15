@@ -10,28 +10,28 @@
 class AiHarnessInit < Formula
   desc "Bootstrap-Werkzeug fuer den AI-Harness-Prozess"
   homepage "https://github.com/pt9912/ai-harness-init"
-  version "0.11.0"
+  version "0.12.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/pt9912/ai-harness-init/releases/download/v0.11.0/ai-harness-init-darwin-arm64"
-      sha256 "8fa281fc6ce92d42958c6dccac1d8ae767ef81d9e0e3d28f7f848f0111bf5e8a"
+      url "https://github.com/pt9912/ai-harness-init/releases/download/v0.12.0/ai-harness-init-darwin-arm64"
+      sha256 "f7bc455dcfba414f54a76f9e4ac41f1d2d47909c58751b189eb95f5762481f3f"
     end
     on_intel do
-      url "https://github.com/pt9912/ai-harness-init/releases/download/v0.11.0/ai-harness-init-darwin-amd64"
-      sha256 "e747438363642dc30c45672e88e99d396e4da9e0e16b1eb18e322e5909900980"
+      url "https://github.com/pt9912/ai-harness-init/releases/download/v0.12.0/ai-harness-init-darwin-amd64"
+      sha256 "7c785be4814a85641f949060f4046b752e8c87136c92b7b2c43bf4cda239b169"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pt9912/ai-harness-init/releases/download/v0.11.0/ai-harness-init-linux-arm64"
-      sha256 "d759c6be8a33b9390922a099a76964d9ecd4b9d80e4959bfe9aca3f1945f49f8"
+      url "https://github.com/pt9912/ai-harness-init/releases/download/v0.12.0/ai-harness-init-linux-arm64"
+      sha256 "652c60922803cb5ed5c5f5937448a6c79f80fd06caeb4831206e82305bcf5679"
     end
     on_intel do
-      url "https://github.com/pt9912/ai-harness-init/releases/download/v0.11.0/ai-harness-init-linux-amd64"
-      sha256 "2f4aeda0e21565da1c997329a077ce8e6525b0c8c9eb3b09da6b1943e4031766"
+      url "https://github.com/pt9912/ai-harness-init/releases/download/v0.12.0/ai-harness-init-linux-amd64"
+      sha256 "bec46645c6649f689bbe13776a8ff5b78458ff2768b4a9e779bfaa6203f1abd0"
     end
   end
 
